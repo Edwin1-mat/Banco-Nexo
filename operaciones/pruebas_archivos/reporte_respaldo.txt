@@ -1,0 +1,21 @@
+OPERACIONES REGISTRADAS
+
+1. Apertura de cuenta de prueba
+2. Consulta de saldo
+3. Transferencia interna
+4. Validacion de operaciones
+5. Registro de movimientos
+6. Verificacion de autorizaciones
+7. Generacion de reportes
+8. Control de operaciones pendientes
+9. Revision de transacciones
+10. Seguimiento de incidencias
+
+OBSERVACIONES
+
+Las operaciones registradas corresponden
+a datos ficticios utilizados para comprobar
+la organizacion y administracion de archivos
+dentro del servidor GNU/Linux de Banco Nexo.
+
+FIN DEL REPORTE
